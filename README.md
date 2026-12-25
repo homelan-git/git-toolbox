@@ -217,14 +217,14 @@ Once the dedicated Git Toolbox has been installed, normal Git operations can use
 
 The primary installation method uses the published GHCR image.
 
-The image tags correspond to Fedora major versions. For example, the `44` tag is intended for Fedora CoreOS 44.
+The image tags correspond to Fedora major versions. For example, the `45` tag is intended for Fedora CoreOS 45.
 
 ### 1. Pull the image
 
-For Fedora CoreOS 44:
+For Fedora CoreOS 45:
 
 ```bash
-podman pull ghcr.io/homelan-git/git-toolbox:44
+podman pull ghcr.io/homelan-git/git-toolbox:45
 ```
 
 Alternatively, use the `latest` tag:
@@ -237,11 +237,11 @@ For reproducible installations, prefer the explicit Fedora major-version tag.
 
 ### 2. Create the toolbox
 
-For Fedora CoreOS 44:
+For Fedora CoreOS 45:
 
 ```bash
 toolbox create \
-    --image ghcr.io/homelan-git/git-toolbox:44 \
+    --image ghcr.io/homelan-git/git-toolbox:45 \
     git-toolbox
 ```
 
@@ -740,7 +740,7 @@ The toolbox image can be updated independently of the Fedora CoreOS host.
 Pull the latest image for the current Fedora major version:
 
 ```bash
-podman pull ghcr.io/homelan-git/git-toolbox:44
+podman pull ghcr.io/homelan-git/git-toolbox:45
 ```
 
 ### Recreate the toolbox
@@ -761,7 +761,7 @@ Create it again:
 
 ```bash
 toolbox create \
-    --image ghcr.io/homelan-git/git-toolbox:44 \
+    --image ghcr.io/homelan-git/git-toolbox:45 \
     git-toolbox
 ```
 

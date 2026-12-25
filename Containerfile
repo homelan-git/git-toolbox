@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora-toolbox:44
+FROM registry.fedoraproject.org/fedora-toolbox:45
 
 # renovate: datasource=github-release-attachments depName=git-ecosystem/git-credential-manager versioning=semver
 ARG GCM_VERSION=3.0.2
@@ -7,6 +7,10 @@ ARG GCM_ARCH=x64
 
 LABEL org.opencontainers.image.title="git-toolbox"
 LABEL org.opencontainers.image.description="Git development toolbox for Fedora CoreOS"
+LABEL org.opencontainers.image.source="https://github.com/homelan-git/git-toolbox"
+LABEL org.opencontainers.image.documentation="https://github.com/homelan-git/git-toolbox#readme"
+LABEL org.opencontainers.image.vendor="homelan-git"
+# version, revision and created are set by the workflow
 
 RUN dnf5 install -y \
     git \
