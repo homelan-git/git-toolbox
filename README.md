@@ -729,7 +729,7 @@ GitHub waits for the required CI checks before merging.
 
 After a successful merge into the default branch, GitHub Actions builds, tests and publishes the updated image to GHCR.
 
-Fedora major upgrades are handled through Renovate pull requests. The workflow automatically detects the new Fedora version and publishes the image under the corresponding GHCR tag.
+Fedora major upgrades are only offered in the Dependency Dashboard: the pull request is created on request, once Fedora CoreOS uses the new version. The workflow automatically detects the new Fedora version and publishes the image under the corresponding GHCR tag.
 
 ## Updating the Toolbox
 

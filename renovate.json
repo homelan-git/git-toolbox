@@ -34,7 +34,7 @@
       "automerge": true
     },
     {
-      "description": "Automatically merge Fedora Toolbox major upgrades",
+      "description": "Fedora Toolbox major upgrades: only on request, Fedora CoreOS follows later",
       "matchManagers": [
         "dockerfile"
       ],
@@ -44,7 +44,8 @@
       "matchUpdateTypes": [
         "major"
       ],
-      "automerge": true
+      "automerge": false,
+      "dependencyDashboardApproval": true
     },
     {
       "description": "Automatically merge Fedora Toolbox image digest updates",
