@@ -1,4 +1,4 @@
-FROM registry.fedoraproject.org/fedora-toolbox:45@sha256:04e42272db0691f164f42548b6efccb3e740962aa83d2e47c9e98bc88515538c
+FROM registry.fedoraproject.org/fedora-toolbox:45@sha256:4c214fee1e0e80adbe2949e9c2e1ef26c16a9a44bd11e3aa9143aa7469c78049
 
 # Version with "v", exactly like the release tag: Renovate looks it up for the checksum.
 # Nothing may be between the next three lines.
